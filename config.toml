@@ -1,0 +1,16 @@
+# Streamlit reads this file from the directory where you RUN the command,
+# so launch the dashboard from the repository root:
+#     streamlit run scripts/dashboard.py
+#
+# Forces the light theme the dashboard CSS was designed for, so native widgets
+# (sidebar inputs, selects) match the custom cards even if the viewer's OS is in dark mode.
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
